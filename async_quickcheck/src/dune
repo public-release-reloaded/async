@@ -2,5 +2,6 @@
  (name async_quickcheck)
  (public_name async.async_quickcheck)
  (libraries async_kernel core)
+ (flags (:standard -w -67))
  (preprocess
   (pps ppx_jane)))
