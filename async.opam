@@ -12,17 +12,17 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "async_kernel"
-  "async_log"
-  "async_rpc_kernel"
-  "async_unix"
-  "core"
-  "core_kernel"
-  "core_unix"
-  "ppx_expect"
-  "ppx_jane"
-  "textutils"
-  "dune"             {>= "3.17.0"}
+  "async_kernel" {>= "v0.18~" & < "v0.19~"}
+  "async_log" {>= "v0.18~" & < "v0.19~"}
+  "async_rpc_kernel" {>= "v0.18~" & < "v0.19~"}
+  "async_unix" {>= "v0.18~" & < "v0.19~"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "core_kernel" {>= "v0.18~" & < "v0.19~"}
+  "core_unix" {>= "v0.18~" & < "v0.19~"}
+  "ppx_expect" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "textutils" {>= "v0.18~" & < "v0.19~"}
+  "dune" {>= "3.17.0"}
 ]
 available: arch != "x86_32"
 synopsis: "Monadic concurrency library"
